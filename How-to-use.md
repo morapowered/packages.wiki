@@ -18,6 +18,9 @@ repositories {
             username = localProperties.getProperty("gpr.username") ?: System.getenv("GH_USERNAME")
             password = localProperties.getProperty("gpr.token") ?: System.getenv("GH_TOKEN")
         }
+        content {
+            includeGroup("io.github.morapowered")
+        }
     }
 }
 ```
@@ -37,6 +40,9 @@ repositories {
         credentials {
             username = localProperties.getProperty("gpr.username") ?: System.getenv("GH_USERNAME")
             password = localProperties.getProperty("gpr.token") ?: System.getenv("GH_TOKEN")
+        }
+        content {
+            includeGroup "io.github.morapowered"
         }
     }
 }
