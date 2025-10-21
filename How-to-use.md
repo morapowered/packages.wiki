@@ -19,7 +19,9 @@ repositories {
             password = localProperties.getProperty("gpr.token") ?: System.getenv("GH_TOKEN")
         }
         content {
-            includeGroup("io.github.morapowered")
+            // includeGroupByRegex("com.velocitypowered") -> If you use velocity-language-kotlin
+            includeGroupByRegex("io.github.morapowered")
+            includeGroupByRegex("io.github.morapowered.*")
         }
     }
 }
@@ -42,7 +44,9 @@ repositories {
             password = localProperties.getProperty("gpr.token") ?: System.getenv("GH_TOKEN")
         }
         content {
-            includeGroup "io.github.morapowered"
+            //includeGroupByRegex "com.velocitypowered"  -> If you use velocity-language-kotlin
+            includeGroupByRegex "io.github.morapowered"
+            includeGroupByRegex "io.github.morapowered.*"
         }
     }
 }
